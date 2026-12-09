@@ -1,0 +1,10 @@
+{
+  "name": "monetor-code-sample",
+  "private": true,
+  "scripts": {
+    "test": "node --test \"backend/tests/*.test.js\""
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
